@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect fill="#0a0a0a" width="1920" height="1080"/>
+  <circle cx="960" cy="540" r="400" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <text x="50%" y="50%" font-family="Inter, sans-serif" font-size="48" fill="#ffffff" text-anchor="middle" dy="0.35em">Cinematic Hero — Demo Poster</text>
+  <text x="50%" y="60%" font-family="Inter, sans-serif" font-size="24" fill="#9ca3af" text-anchor="middle">GATHR · Placeholder media asset</text>
+</svg>
